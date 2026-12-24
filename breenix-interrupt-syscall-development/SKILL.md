@@ -394,8 +394,6 @@ Invoke this skill when:
 
 - Intel Software Developer Manual Vol 3, Chapter 6: Interrupt and Exception Handling
 - AMD64 Architecture Manual Vol 2, Chapter 8: Exceptions and Interrupts
-- Linux kernel: arch/x86/entry/entry_64.S - pristine syscall entry path
-- FreeBSD: sys/amd64/amd64/exception.S - interrupt handling
 
 ## VERSION HISTORY
 

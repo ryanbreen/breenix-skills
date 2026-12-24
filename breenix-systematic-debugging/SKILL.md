@@ -278,10 +278,8 @@ Based on TIMER_INTERRUPT_INVESTIGATION.md:
 **Problem**: Kernel hanging after enabling interrupts
 
 **Investigation**:
-1. Compare with other OS implementations (blog_os, xv6, Linux)
-2. Identify what they do (minimal timer handlers)
-3. Identify what Breenix does (complex timer handler with locks)
-4. Hypothesis: Timer handler too complex
+1. Identify what Breenix does (complex timer handler with locks)
+2. Hypothesis: Timer handler too complex
 
 **Solution**: Create simple_timer.rs with minimal handler
 
